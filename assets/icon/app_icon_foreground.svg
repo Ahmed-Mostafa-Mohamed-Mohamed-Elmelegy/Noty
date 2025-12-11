@@ -1,0 +1,28 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Note paper shadow -->
+  <rect x="330" y="250" width="400" height="520" rx="35" fill="rgba(0,0,0,0.15)"/>
+  
+  <!-- Note paper -->
+  <rect x="312" y="232" width="400" height="520" rx="35" fill="white"/>
+  
+  <!-- Lines on paper -->
+  <line x1="370" y1="350" x2="654" y2="350" stroke="#E8EAF6" stroke-width="10" stroke-linecap="round"/>
+  <line x1="370" y1="420" x2="654" y2="420" stroke="#E8EAF6" stroke-width="10" stroke-linecap="round"/>
+  <line x1="370" y1="490" x2="580" y2="490" stroke="#E8EAF6" stroke-width="10" stroke-linecap="round"/>
+  <line x1="370" y1="560" x2="620" y2="560" stroke="#E8EAF6" stroke-width="10" stroke-linecap="round"/>
+  <line x1="370" y1="630" x2="540" y2="630" stroke="#E8EAF6" stroke-width="10" stroke-linecap="round"/>
+  
+  <!-- Pencil -->
+  <g transform="translate(500, 480) rotate(45)">
+    <rect x="0" y="0" width="220" height="50" rx="6" fill="#FFD93D"/>
+    <rect x="0" y="0" width="220" height="16" rx="6" fill="#FFE066"/>
+    <polygon points="220,0 220,50 270,25" fill="#2D3436"/>
+    <polygon points="245,12 245,38 270,25" fill="#F8F9FA"/>
+    <rect x="-40" y="4" width="45" height="42" rx="5" fill="#FF6B6B"/>
+    <rect x="-40" y="4" width="45" height="12" rx="5" fill="#FF8787"/>
+    <rect x="-4" y="0" width="12" height="50" fill="#B2BEC3"/>
+  </g>
+  
+  <!-- Bookmark -->
+  <path d="M650 232 L650 320 L675 295 L700 320 L700 232" fill="#FF6B6B"/>
+</svg>
